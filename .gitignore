@@ -1,0 +1,7 @@
+# KiCad local settings and backups
+*.kicad_prl
+*.bak
+/.history/
+
+# Local vendor datasheet
+/40001795E.pdf
