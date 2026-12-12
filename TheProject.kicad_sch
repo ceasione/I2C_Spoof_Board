@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "173aa6bd-d300-4607-930d-b4a2160a8ffb")
 	(paper "A5")
+	(title_block
+		(title "I2C_Spoof_Board")
+		(date "Pending")
+		(rev "0.1")
+		(company "INTERSMARTGROUP")
+	)
 	(lib_symbols
 		(symbol "C_Small_1"
 			(pin_numbers

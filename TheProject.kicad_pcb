@@ -7,6 +7,12 @@
 		(legacy_teardrops no)
 	)
 	(paper "A5")
+	(title_block
+		(title "I2C_Spoof_Board")
+		(date "Pending")
+		(rev "0.1")
+		(company "INTERSMARTGROUP")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" power)
