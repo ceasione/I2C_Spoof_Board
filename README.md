@@ -8,7 +8,7 @@ A compact KiCad hardware design for replacing an existing I²C peripheral with a
 
 - 16 × 11.5 mm, four-layer PCB designed for a 3.3 V supply
 - I²C target interface and ICSP programming pads
-- Low-power operation with planned wake-up on I²C activity
+- Low-power operation
 
 Open [`TheProject.kicad_pro`](TheProject.kicad_pro) in KiCad 10 to inspect the schematic and PCB. The project includes its custom symbol library.
 
