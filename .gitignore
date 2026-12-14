@@ -1,7 +1,11 @@
 # KiCad local settings and backups
 *.kicad_prl
 *.bak
-/.history/
+.history/
+~*.lck
+
+# Dolphin folder settings
+.directory
 
 # Local vendor datasheet
 /40001795E.pdf
