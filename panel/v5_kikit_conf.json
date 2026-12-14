@@ -1,0 +1,66 @@
+{
+    "layout": {
+        "rows": "5",
+        "cols": "5"
+    },
+    "tabs": {
+        "type": "full",
+        "cutout": "0mm",
+        "patchcorners": "False"
+    },
+    "cuts": {
+        "type": "vcuts",
+        "clearance": "0.8mm"
+    },
+    "framing": {
+        "type": "frame",
+        "hspace": "0mm",
+        "vspace": "0mm",
+        "mintotalheight": "50mm",
+        "mintotalwidth": "70mm"
+    },
+    "tooling": {
+        "type": "4hole",
+        "hoffset": "2.5mm",
+        "voffset": "2.5mm"
+    },
+    "fiducials": {
+        "type": "4fid",
+        "hoffset": "7.5mm",
+        "voffset": "2.5mm"
+    },
+    "text": {
+        "type": "simple",
+        "hoffset": "-1mm",
+        "voffset": "2.5mm",
+        "width": "2mm",
+        "height": "2mm",
+        "text": "I2C_Spoof_Board"
+    },
+    "text2": {
+        "type": "simple",
+        "voffset": "-2.5mm",
+        "width": "2mm",
+        "height": "2mm",
+        "text": "TOP",
+        "anchor": "mb"
+    },
+    "text3": {
+        "type": "simple",
+        "hoffset": "-1mm",
+        "voffset": "2.5mm",
+        "width": "2mm",
+        "height": "2mm",
+        "layer": "B.SilkS",
+        "text": "I2C_Spoof_Board"
+    },
+    "text4": {
+        "type": "simple",
+        "voffset": "-2.5mm",
+        "width": "2mm",
+        "height": "2mm",
+        "layer": "B.SilkS",
+        "text": "BOT",
+        "anchor": "mb"
+    }
+}
