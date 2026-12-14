@@ -9,3 +9,8 @@
 
 # Local vendor datasheet
 /40001795E.pdf
+
+# Generated KiKit panel
+/panel/v5.kicad_pcb
+/panel/v5.kicad_pro
+/panel/v5.kicad_dru
