@@ -27,7 +27,8 @@
     "fiducials": {
         "type": "4fid",
         "hoffset": "7.5mm",
-        "voffset": "2.5mm"
+        "voffset": "2.5mm",
+        "opening": "2mm"
     },
     "text": {
         "type": "simple",
