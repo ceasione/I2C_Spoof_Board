@@ -3798,14 +3798,6 @@
 		(uuid "0088dd22-929f-4449-80a8-75afd3d4ae8e")
 	)
 	(via
-		(at 104.86875 65.83125)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "VSS")
-		(uuid "10afe276-1048-4346-82bf-fff225a2da57")
-	)
-	(via
 		(at 100.6 65.659148)
 		(size 0.6)
 		(drill 0.3)
