@@ -8,7 +8,8 @@
 .directory
 
 # Local vendor datasheet
-/40001795E.pdf
+/docs/40001795E.pdf
+/docs/iqs231a_datasheet.pdf
 
 # Generated KiKit panel
 /panel/v5.kicad_pcb
