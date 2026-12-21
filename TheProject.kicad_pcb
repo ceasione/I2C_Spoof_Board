@@ -1640,7 +1640,7 @@
 				)
 			)
 		)
-		(property "Value" "PIC16LF18325-I/JQ"
+		(property "Value" "PIC16F18325-I/JQ"
 			(at 0 3.3 90)
 			(layer "F.Fab")
 			(hide yes)

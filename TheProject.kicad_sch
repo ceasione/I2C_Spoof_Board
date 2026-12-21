@@ -783,7 +783,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "TheLib:PIC16LF18325-I/JQ"
+		(symbol "TheLib:PIC16F18325-I/JQ"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -800,7 +800,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "PIC16LF18325-I/JQ"
+			(property "Value" "PIC16F18325-I/JQ"
 				(at 2.1433 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -866,7 +866,7 @@
 					)
 				)
 			)
-			(symbol "PIC16LF18325-I/JQ_0_1"
+			(symbol "PIC16F18325-I/JQ_0_1"
 				(rectangle
 					(start -15.24 10.16)
 					(end 15.24 -7.62)
@@ -879,7 +879,7 @@
 					)
 				)
 			)
-			(symbol "PIC16LF18325-I/JQ_1_1"
+			(symbol "PIC16F18325-I/JQ_1_1"
 				(pin bidirectional line
 					(at -17.78 -5.08 0)
 					(length 2.54)
@@ -2396,7 +2396,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TheLib:PIC16LF18325-I/JQ")
+		(lib_id "TheLib:PIC16F18325-I/JQ")
 		(at 74.93 69.85 0)
 		(unit 1)
 		(body_style 1)
@@ -2418,7 +2418,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PIC16LF18325-I/JQ"
+		(property "Value" "PIC16F18325-I/JQ"
 			(at 77.0733 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
