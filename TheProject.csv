@@ -1,8 +1,0 @@
-"Id","Designator","Footprint","Quantity","Designation","Supplier and ref",
-1,"C1","C_0402_1005Metric",1,"100nF","YAGEO CC0402JRX7R6BB104","https://hr.mouser.com/en/ProductDetail/YAGEO/CC0402JRX7R6BB104"
-2,"C2","C_0402_1005Metric_Pad0.74x0.62mm_HandSolder",1,"100nF","YAGEO CC0402JRX7R6BB104","https://hr.mouser.com/en/ProductDetail/YAGEO/CC0402JRX7R6BB104"
-3,"J1","Hirose_DF52-2S-0.8H_1x02-1MP_P0.80mm_Horizontal",1,"Conn_01x02",,
-4,"R1","R_0402_1005Metric",1,"10K","Vishay CRCW040210K0JNED","https://hr.mouser.com/en/ProductDetail/Vishay/CRCW040210K0JNED"
-5,"R2","R_0402_1005Metric",1,"100R","YAGEO RC0402FR-07100RL","https://hr.mouser.com/en/ProductDetail/YAGEO/RC0402FR-07100RL"
-6,"R3, R4, R5, R6","R_0402_1005Metric",4,"DNP",,
-7,"U1","UQFN-16-1EP_4x4mm_P0.65mm_EP2.6x2.6mm",1,"PIC16LF18325-I/JQ",,"https://hr.mouser.com/en/ProductDetail/Microchip-Technology/PIC16LF18325-I-JQ?qs=YvTEJ%2FLhu6UCRH7jzcTqbw%3D%3D"
