@@ -35,4 +35,6 @@ The KiKit panel arranges 25 boards in a 5 × 5 grid with V-scoring, fiducials, a
 
 ## Status
 
-The KiCad design and panel presets are available. Fabrication pending.
+PCB Rev. A - First prototype fabrication
+Panel: v5_extended_lowermargs
+Submitted to PCBWay for fabrication on 2026-12-22.
