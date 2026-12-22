@@ -18,6 +18,9 @@
 /panel/v5_extended.kicad_pcb
 /panel/v5_extended.kicad_pro
 /panel/v5_extended.kicad_dru
+/panel/v5_extended_lowermargins.kicad_pcb
+/panel/v5_extended_lowermargins.kicad_pro
+/panel/v5_extended_lowermargins.kicad_dru
 
 # Gerber files
 gerbers/
